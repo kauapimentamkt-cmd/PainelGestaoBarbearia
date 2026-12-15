@@ -25,7 +25,7 @@ export default function Login() {
         const { data, error } = await supabase.auth.signUp({
           email,
           password,
-          options: { emailRedirectTo: window.location.origin },
+          options: { emailRedirectTo: window.location.origin + import.meta.env.BASE_URL },
         })
         if (error) throw error
         if (!data.session) setInfo('Conta criada. Enviamos um link de confirmação para o seu e-mail. Confirme e depois entre aqui.')

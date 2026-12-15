@@ -13,7 +13,13 @@ npm run dev            # http://localhost:5173
 
 `VITE_CLIENT_URL` é o endereço onde a página do cliente está publicada (usado para montar o link de cada barbearia).
 
-## Publicar no Netlify
+## No ar (GitHub Pages)
+
+https://kauapimentamkt-cmd.github.io/PainelGestaoBarbearia/
+
+Cada envio para a branch `main` publica sozinho pelo GitHub Actions (`.github/workflows/deploy.yml`).
+
+## Publicar no Netlify (opcional)
 
 - Build: `npm run build` · Pasta: `dist`
 - Variáveis de ambiente: `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`, `VITE_CLIENT_URL`
